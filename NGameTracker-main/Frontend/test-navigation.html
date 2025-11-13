@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Navegación de Cartas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #1a1a1a;
+            color: white;
+            padding: 20px;
+        }
+        
+        .cards-container {
+            position: relative;
+            margin: 20px 0;
+        }
+        
+        .cards-grid {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            padding: 20px 0;
+        }
+        
+        .cards-grid::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .card {
+            min-width: 250px;
+            background: #333;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .nav-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(233, 69, 96, 0.8);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            cursor: pointer;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .nav-arrow-left {
+            left: 10px;
+        }
+        
+        .nav-arrow-right {
+            right: 10px;
+        }
+        
+        .arrow-icon {
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test de Navegación de Cartas</h1>
+    
+    <div class="cards-container">
+        <button class="nav-arrow nav-arrow-left" onclick="scrollCards('Test', -1)">
+            <span class="arrow-icon">‹</span>
+        </button>
+        <button class="nav-arrow nav-arrow-right" onclick="scrollCards('Test', 1)">
+            <span class="arrow-icon">›</span>
+        </button>
+        
+        <div class="cards-grid" id="cards-grid-Test">
+            <div class="card">
+                <h3>Card 1</h3>
+                <p>Contenido de prueba</p>
+            </div>
+            <div class="card">
+                <h3>Card 2</h3>
+                <p>Contenido de prueba</p>
+            </div>
+            <div class="card">
+                <h3>Card 3</h3>
+                <p>Contenido de prueba</p>
+            </div>
+            <div class="card">
+                <h3>Card 4</h3>
+                <p>Contenido de prueba</p>
+            </div>
+            <div class="card">
+                <h3>Card 5</h3>
+                <p>Contenido de prueba</p>
+            </div>
+            <div class="card">
+                <h3>Card 6</h3>
+                <p>Contenido de prueba</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function scrollCards(section, direction) {
+            const cardsGrid = document.getElementById(`cards-grid-${section}`);
+            if (!cardsGrid) return;
+
+            const card = cardsGrid.querySelector('.card');
+            if (!card) return;
+
+            const cardWidth = card.offsetWidth;
+            const gap = parseInt(window.getComputedStyle(cardsGrid).gap) || 16;
+            const scrollAmount = cardWidth + gap;
+
+            cardsGrid.scrollBy({
+                left: scrollAmount * direction,
+                behavior: 'smooth'
+            });
+
+            console.log(`Scrolling ${direction > 0 ? 'right' : 'left'} by ${scrollAmount}px`);
+        }
+        
+        console.log('Navigation test loaded successfully!');
+    </script>
+</body>
+</html>

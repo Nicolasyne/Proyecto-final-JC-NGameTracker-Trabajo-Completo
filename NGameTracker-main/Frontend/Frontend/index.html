@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGamesTracker</title>
+  <link rel="icon" type="image/png" href="./img/GameTracker.png">
+  <link rel="apple-touch-icon" href="./img/GameTracker.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Solitreo&display=swap" rel="stylesheet">
+
+</head>
+  <nav>
+    <ul>
+      <li><a href="#Juegos">Juegos</a></li>
+      <li><a href="#Anime">Anime</a></li>
+      <li><a href="#Peliculas">Películas</a></li>
+      <li><a href="#Biblioteca">Biblioteca</a></li>
+    </ul>
+  </nav>
+
+  <header> 
+    <h1>NGamesTracker</h1>
+    <img src="./img/GameTracker.png" width="300" height="200" alt="Logo de NGamesTracker" class="logo">
+    <h4>NGamesTracker una bibloteca virtual para tus juegos, animes y peliculas.</h4>
+  </header>
+  </nav>
+
+  <main>
+    <!-- SECCIÓN VIDEOJUEGOS -->
+    <section id="Juegos">
+      <h2>🎮 Juegos</h2>
+      <h3>Algunos juegos recomendados</h3>
+      
+      <!-- Grid de tarjetas de videojuegos -->
+      <div class="cards-container">
+        <button class="nav-arrow nav-arrow-left" onclick="scrollCards('Videojuegos', -1)">
+          <span class="arrow-icon">‹</span>
+        </button>
+        <div class="cards-grid" id="cards-grid-Videojuegos">
+          <article class="card">
+            <div class="card-image">
+              <img src="./img/Fc26.jpg" alt="FC26">
+              <span class="card-category">Deportes</span>
+            </div>
+            <div class="card-content">
+              <h3>FC26</h3>
+              <div class="rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-number">3.9/5</span>
+              </div>
+              <p class="card-description">El Club es tuyo en EA SPORTS FC™ 26. Juega a tu manera con una experiencia de juego renovada impulsada por los comentarios de la comunidad, Desafíos en vivo de Mánager que traen historias frescas a la nueva temporada y Arquetipos inspirados en los Grandes del deporte.</p>
+              <div class="card-stats">
+                <span> Desarrollado: EA Sports</span>
+                <span> Lanzado:25 Sep 2025</span>
+                <span>👥 7,321 reseñas</span>
+                <span>💬 554 comentarios</span>
+              </div>
+              <button class="btn btn-primary">Ver Reseñas</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="./img/Silksong.jpg" alt="Silksong">
+              <span class="card-category"> Metroidvania</span>
+            </div>
+            <div class="card-content">
+              <h3>Silksong</h3>
+              <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-number">4.9/5</span>
+              </div>
+              <p class="card-description">¡Descubre un vasto reino embrujado en Hollow Knight: Silksong! Explora, lucha y sobrevive mientras asciendes a la cima de un vasto reino gobernado por la seda y el canto.</p>
+              <div class="card-stats">
+                <span> Desarrollado: Team Cherry</span>
+                <span> Lanzado:4 Sep 2025</span>
+                <span>👥 12,345 reseñas</span>
+                <span>💬 3,203 comentarios</span>
+              </div>
+              <button class="btn btn-primary">Ver Reseñas</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="./img/Red 2.jpeg" alt="Red Dead Redemption 2">
+              <span class="card-category">Aventura</span>
+            </div>
+            <div class="card-content">
+              <h3>Red Dead Redemption 2</h3>
+              <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-number">4.8/5</span>
+              </div>
+              <p class="card-description">Arthur Morgan y la banda de Van der Linde se ven obligados a huir. Con agentes federales y cazarrecompensas pisándoles los talones, la banda deberá atracar, robar y luchar para sobrevivir en su camino por el escabroso territorio.</p>
+              <div class="card-stats">
+                <span> Desarrollado: Rockstar Games</span>
+                <span> Lanzado:5 Dic 2019</span>
+                <span>👥 10,673 reseñas</span>
+                <span>💬 641 comentarios</span>
+              </div>
+              <button class="btn btn-primary">Ver Reseñas</button>
+            </div>
+          </article>
+
+            <article class="card">
+            <div class="card-image">
+              <img src="./img/images.jfif" alt="Bendy and the Ink Machine">
+              <span class="card-category">Terror</span>
+            </div>
+            <div class="card-content">
+              <h3>Bendy and the Ink Machine</h3>
+              <div class="rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-number">4.4/5</span>
+              </div>
+              <p class="card-description">Bendy and the Ink Machine® es un juego de terror de rompecabezas y acción en primera persona que comienza en los primeros días de la animación y termina en un futuro muy oscuro.</p>
+              <div class="card-stats">
+                <span> Desarrollado:Joey Drew Studios</span>
+                <span> Lanzado: 9 Feb 2017</span>
+                <span>👥 8,673 reseñas</span>
+                <span>💬 141 comentarios</span>
+              </div>
+              <button class="btn btn-primary">Ver Reseñas</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="./img/Ultrakill2.jpg" alt="ULTRAKILL">
+              <span class="card-category">Accion/FPS</span>
+            </div>
+            <div class="card-content">
+              <h3>ULTRAKILL</h3>
+              <div class="rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-number">4.7/5</span>
+              </div>
+              <p class="card-description">Ultrakill es un juego de disparos en primera persona de ritmo rápido que pone énfasis en el movimiento y en las técnicas estilizadas. El jugador debe recorrer una interpretación de las capas del infierno de Dante, con tres actos cada uno compuesto por tres capas divididas en múltiples niveles.</p>
+              <div class="card-stats">
+                <span> Desarrollado: Arsi "Hakita" Patala</span>
+                <span> Lanzado: 3 Sep 2020</span>
+                <span>👥 10,123 reseñas</span>
+                <span>💬 453 comentarios</span>
+              </div>
+              <button class="btn btn-primary">Ver Reseñas</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-image">
+              <img src="./img/gta.jfif" alt="Grand Theft Auto V">
+              <span class="card-category">Accion/Mundo Abierto</span>
+            </div>
+            <div class="card-content">
+              <h3>Grand Theft Auto V</h3>
+              <div class="rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-number">4.8/5</span>
+              </div>
+              <p class="card-description">Cuando un joven estafador callejero, un ladrón de bancos retirado y un psicópata aterrador se ven involucrados con lo peor y más desquiciado del mundo criminal, el gobierno de los EE. UU. y la industria del espectáculo, deberán llevar a cabo una serie de peligrosos golpes para sobrevivir en una ciudad implacable en la que no pueden confiar en nadie. Y mucho menos los unos en los otros.</p>
+              <div class="card-stats">
+                <span> Desarrollado:Rockstar Games</span>
+                <span> Lanzado: 17 Sep 2013</span>
+                <span>👥 27,673 reseñas</span>
+                <span>💬 9741 comentarios</span>
+              </div>
+              <button class="btn btn-primary">Ver Reseñas</button>
+            </div>
+          </article>
+             
+          <article class="card">
+            <div class="card-image">
+              <img src="./img/minecraft.jpg" alt="Minecraft">
+              <span class="card-category">Aventura/Sandbox</span>
+            </div>
+            <div class="card-content">
+              <h3>Minecraft</h3>
+              <div class="rating">
+                <span class="stars">★★★★☆</span>
+                <span class="rating-number">4.5/5</span>
+              </div>
+              <p class="card-description">Minecraft es un juego de construcción y aventura en un mundo abierto generado proceduralmente. Los jugadores pueden explorar, recolectar recursos, construir estructuras y enfrentarse a criaturas en un entorno sandbox que fomenta la creatividad y la supervivencia.</p>
+              <div class="card-stats">
+                <span> Desarrollado: Mojang Studios</span>
+                <span> Lanzado: 18 Nov 2011</span>
+                <span>👥 43,128 reseñas</span>
+                <span>💬 16,269 comentarios</span>
+              </div>
+              <button class="btn btn-primary">Ver Reseñas</button>
+            </div>
+          </article>
+        </div>
+        <button class="nav-arrow nav-arrow-right" onclick="scrollCards('Videojuegos', 1)">
+          <span class="arrow-icon">›</span>
+        </button>
+      </div>
+
+    </section>
+
+    <!-- SECCIÓN ANIME -->
+    <section id="Anime">
+      <h2>🎌 Anime </h2>
+      <h3>Algunos animes recomendados</h3>
+      
+      <div class="cards-container">
+        <button class="nav-arrow nav-arrow-left" onclick="scrollCards('Anime', -1)">
+          <span class="arrow-icon">‹</span>
+        </button>
+        <div class="cards-grid" id="cards-grid-Anime">
+        <article class="card">
+          <div class="card-image">
+            <img src="./img/Bocchi.jpg" alt="Bocchi-the-rock">
+            <span class="card-category">Musica/Comedia</span>
+          </div>
+          <div class="card-content">
+            <h3>Bocchi-the-rock</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.9/5</span>
+            </div>
+            <p class="card-description">Hitori es una chica muy introvertida e incapaz de relacionarse socialmente. Sin embargo, ama la música y su sueño es formar una banda y ser famosa. Un día, mientras iba con su guitarra, se encuentra con una chica que necesita un guitarrista para tocar urgentemente en una banda. A partir de aquí, Hitori tendrá que superar sus miedos para poder alcanzar su sueño.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 9 Oct 2022</span>
+              <span> 2 Temporadas </span>
+              <span>👥 13,605 reseñas</span>
+              <span>💬 2,108 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="img/spy-family.jpg" alt="Spy x Family">
+            <span class="card-category">Comedia/Drama/Shounen</span>
+          </div>
+          <div class="card-content">
+            <h3>Spy x Family</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.8/5</span>
+            </div>
+            <p class="card-description">Todo el mundo tiene una parte de sí misma que no puede mostrarse a los demás. En una era en la que las naciones de todo el mundo se encuentran involucradas en una feroz guerra de información a puerta cerrada, Ostania y Westalis llevan décadas en guerra fría. La División de Inteligencia de Westalis (WISE) envía a su mejor espía, "Crepúsculo", en una misión ultrasecreta para vigilar los movimientos de Donovan Desmond, quien dirige el Partido Nacional por la Unidad de Ostania, responsable de bombardear los esfuerzos de paz entre ambos países.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 9 Abr 2022</span>
+              <span> 3 Temporadas </span>
+              <span>👥 12,876 reseñas</span>
+              <span>💬 1,943 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="img/jujutsu-kaisen.jpg" alt="Jujutsu Kaisen">
+            <span class="card-category">Accion</span>
+          </div>
+          <div class="card-content">
+            <h3>Jujutsu Kaisen</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.9/5</span>
+            </div>
+            <p class="card-description">Yuka Okkotsu obtiene el control de una maldición extremadamente poderosa y acaba inscrito en el Colegio Técnico de Magia Metropolitana de Tokio, donde otros hechiceros deciden ayudarlo a controlar y vigilar su poder</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 24 Dic 2021</span>
+              <span> 2 Temporadas </span>
+              <span>👥 22,876 reseñas</span>
+              <span>💬 7,943 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="img/Komi 2.jfif" alt="Komi Can't Communicate">
+            <span class="card-category">Comedia/Romance</span>
+          </div>
+          <div class="card-content">
+            <h3>Komi Can't Communicate</h3>
+            <div class="rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-number">4.5/5</span>
+            </div>
+            <p class="card-description">Komi Shouko, una chica con un problema de comunicación, intenta hacer 100 amigos en su primer año de secundaria con la ayuda de su compañero de clase Tadano Hitohito.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 7 Oct 2021</span>
+              <span> 2 Temporadas </span>
+              <span>👥 12,876 reseñas</span>
+              <span>💬 2,743 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+         <article class="card">
+          <div class="card-image">
+            <img src="img/Dragon Ball Z.jpg" alt="Dragon Ball Z">
+            <span class="card-category">Acción/Aventura</span>
+          </div>
+          <div class="card-content">
+            <h3>Dragon Ball Z</h3>
+            <div class="rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-number">4.6/5</span>
+            </div>
+            <p class="card-description">Las aventuras de un poderoso guerrero llamado Goku, su hijo Gohan y sus aliados, que se ponen al límite para defender la Tierra de las amenazas, ayudados ocasionalmente por un dragón que concede los deseos.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 26 Abr 1989</span>
+              <span> 1 Temporadas </span>
+              <span>👥 24,476 reseñas</span>
+              <span>💬 9,143 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="img/Dandadan.jpeg" alt=" Dandadan">
+            <span class="card-category">Comedia/Terror/Accion</span>
+          </div>
+          <div class="card-content">
+            <h3> Dandadan </h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.9/5</span>
+            </div>
+            <p class="card-description">Cuando Momo, una estudiante de instituto que proviene de una familia de médiums y se burla de los extraterrestres, conoce a Okarun, un chico obsesionado con lo oculto que cree en los extraterrestres, su rivalidad los lleva a enfrentarse a amenazas paranormales reales.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 4 Oct 2024</span>
+              <span> 2 Temporadas </span>
+              <span>👥 16,816 reseñas</span>
+              <span>💬 3,643 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="img/Demonzzz.jpg" alt="Demon Slayer">
+            <span class="card-category">Accion/Shounen</span>
+          </div>
+          <div class="card-content">
+            <h3>Demon Slayer</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.9/5</span>
+            </div>
+            <p class="card-description">Estamos en la era Taisho de Japón. Tanjiro, un joven que se gana la vida vendiendo carbón, descubre un día que su familia ha sido asesinada por un demonio. Para empeorar las cosas, su hermana menor Nezuko, la única superviviente de la masacre, ha sufrido una transformación en demonio. Destrozado por los acontecimientos, Tanjiro decide convertirse en un cazador de demonios para poder devolver a su hermana a la normalidad y matar al demonio que masacró a su familia.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 6 Abr 2019</span>
+              <span> 4 Temporadas </span>
+              <span>👥 19,412 reseñas</span>
+              <span>💬 2,653 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="img/Chainsaw man.png" alt="Chainsaw Man">
+            <span class="card-category">Accion/Shounen</span>
+          </div>
+          <div class="card-content">
+            <h3>Chainsaw Man</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.9/5</span>
+            </div>
+            <p class="card-description">Denji es un adolescente que vive con un demonio motosierra llamado Pochita. Para pagar la deuda que le dejó su padre tras su muerte, ha tenido que ganarse el pan como puede matando demonios y vendiendo sus cadáverse a la mafia, aunque su vida siempre ha sido miserable.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 11 Oct 2022</span>
+              <span> 1 Temporadas </span>
+              <span>👥 17,712 reseñas</span>
+              <span>💬 2,953 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+        </div>
+        <button class="nav-arrow nav-arrow-right" onclick="scrollCards('Anime', 1)">
+          <span class="arrow-icon">›</span>
+        </button>
+      </div>
+
+    </section>
+
+    <!-- SECCIÓN PELÍCULAS -->
+    <section id="Peliculas">
+      <h2>🎬 Películas</h2>
+      <h3>Algunas películas recomendadas</h3>
+      
+      <div class="cards-container">
+        <button class="nav-arrow nav-arrow-left" onclick="scrollCards('Peliculas', -1)">
+          <span class="arrow-icon">‹</span>
+        </button>
+        <div class="cards-grid" id="cards-grid-Peliculas">
+        <article class="card">
+          <div class="card-image">
+            <img src="./img/unnamed.png" alt="It: Chapter Two">
+            <span class="card-category">Terror</span>
+          </div>
+          <div class="card-content">
+            <h3>It: Chapter Two</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">3.7/5</span>
+            </div>
+            <p class="card-description">Veintisiete años después de su primer encuentro con el terrorífico Pennywise, los chicos del "Club de Perdedores" han crecido y se han mudado del pueblo, hasta que una devastadora llamada los vuelve a unir.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 6 Sep 2019 </span>
+              <span> Duracion: 2h 49min </span>
+              <span>👥 9,521 reseñas</span>
+              <span>💬 891 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+          
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="./img/El padrino.jpg" alt="El Padrino">
+            <span class="card-category">Acción</span>
+          </div>
+          <div class="card-content">
+            <h3>El Padrino</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">5.0/5</span>
+            </div>
+            <p class="card-description">El patriarca de una organización criminal transfiere el control de su clandestino imperio a su reacio hijo.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 14 Mar 1972 </span>
+              <span> Duracion: 2h 55min </span>
+              <span>👥 24,521 reseñas</span>
+              <span>💬 3,903 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+         <article class="card">
+          <div class="card-image">
+            <img src="./img/Terminator.jpg" alt="Terminator">
+            <span class="card-category">Acción</span>
+          </div>
+          <div class="card-content">
+            <h3>Terminator</h3>
+            <div class="rating">
+              <span class="stars">★★★★☆</span>
+              <span class="rating-number">4.0/5</span>
+            </div>
+            <p class="card-description">Un cyborg es enviado desde el futuro para asesinar a la madre del futuro líder de la resistencia humana.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 14 Mar 1984 </span>
+              <span> Duracion: 1h 47min </span>
+              <span>👥 14,221 reseñas</span>
+              <span>💬 2,343 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+         <article class="card">
+          <div class="card-image">
+            <img src="./img/Avengers.jfif" alt="Avengers: Endgame">
+            <span class="card-category">Acción</span>
+          </div>
+          <div class="card-content">
+            <h3>Avengers: Endgame</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.8/5</span>
+            </div>
+            <p class="card-description">Los Vengadores restantes trabajan para revertir las acciones de Thanos y restaurar el orden en el universo.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 26 Abr 2019 </span>
+              <span> Duracion: 3h 1min </span>
+              <span>👥 36,521 reseñas</span>
+              <span>💬 10,932 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+
+      <article class="card">
+          <div class="card-image">
+            <img src="./img/joker.jpg" alt="Joker">
+            <span class="card-category">Suspenso/Crimen</span>
+          </div>
+          <div class="card-content">
+            <h3>Joker</h3>
+            <div class="rating">
+              <span class="stars">★★★★★</span>
+              <span class="rating-number">4.9/5</span>
+            </div>
+            <p class="card-description">Arthur Fleck adora hacer reír a la gente, pero su carrera como comediante es un fracaso. El repudio social, la marginación y una serie de trágicos acontecimientos lo conducen por el sendero de la locura y, finalmente, cae en el mundo del crimen.</p>
+            <div class="card-stats">
+              <span> Lanzamiento: 04 Oct 2019 </span>
+              <span> Duracion: 2h 2min </span>
+              <span>👥 20,521 reseñas</span>
+              <span>💬 4,563 comentarios</span>
+            </div>
+            <button class="btn btn-primary">Ver Reseñas</button>
+          </div>
+        </article>
+        </div>
+        <button class="nav-arrow nav-arrow-right" onclick="scrollCards('Peliculas', 1)">
+          <span class="arrow-icon">›</span>
+        </button>
+      </div>
+    </section>
+
+
+
+    <!-- BIBLIOTECA PERSONAL -->
+    <section id="Biblioteca">
+      <h2>📖 Biblioteca Personal</h2>
+      
+      <div class="biblioteca-stats">
+        <div class="stat-card">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Juegos</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Animes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Películas</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">0</div>
+          <div class="stat-label">Total General</div>
+        </div>
+      </div>
+
+      <div class="biblioteca-actions">
+        <button class="btn btn-primary">+ Agregar a Biblioteca</button>
+        <button class="btn btn-secondary">Ver Todo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Creado por Nicolas Suarez para "Jóvenes Creativos" 2025 Paysandú, Uruguay.</p>
+    <h2><copy>NGamesTracker</copy></h2>
+  </footer>
+  <script src="./index.js"></script>
+</body>
+</html>
